@@ -57,12 +57,10 @@ button,.mode-tab,.preset-btn,.seg-btn,.room-btn,.replay-btn,.ply-btn,.theme-pill
 }
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;font-size:13px;white-space:nowrap}
 .mark{
-  width:30px;height:30px;
-  border:1px solid rgba(200,241,105,.5);
-  background:rgba(200,241,105,.08);
+  width:34px;height:34px;
   border-radius:9px;
   display:grid;place-items:center;
-  color:var(--lime);font-size:17px;flex-shrink:0;
+  flex-shrink:0;overflow:hidden;
 }
 .brand small{display:block;color:#808a7c;font:9px 'DM Mono',monospace;letter-spacing:.16em;margin-top:1px}
 .top-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}
@@ -573,7 +571,7 @@ button,.mode-tab,.preset-btn,.seg-btn,.room-btn,.replay-btn,.ply-btn,.theme-pill
 @media(max-width:440px){
   .shell{padding:8px 8px 18px}
   .brand{font-size:12px;gap:8px}
-  .mark{width:26px;height:26px;font-size:15px}
+  .mark{width:28px;height:28px}
   .top-controls{gap:5px}
   .theme-pill{padding:4px 7px;font-size:9px}
   .top-btn{padding:5px 8px;font-size:9px}
